@@ -77,6 +77,30 @@
 
     #snow { position: fixed; inset: 0; z-index: 1000; pointer-events: none; }
 
+    /* ⭐ DONATE BUTTON ⭐ */
+    .donate-box {
+      position: fixed;
+      bottom: 70px; /* desktop + landscape */
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2000;
+      text-align: center;
+    }
+
+    .donate-btn {
+      background: #d31c1c;
+      color: #fff;
+      font-weight: 800;
+      padding: 12px 20px;
+      border-radius: 14px;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+      display: inline-block;
+      font-size: 1.05em;
+    }
+
+    #snow { position: fixed; inset: 0; z-index: 1000; pointer-events: none; }
+    
     @media (max-width: 600px) {
       .status-popup { font-size: 1em; padding: 12px 10px 10px 10px; min-width: 160px; }
       .info-popup { font-size: 0.8em; bottom: 10px; gap: 8px; }
